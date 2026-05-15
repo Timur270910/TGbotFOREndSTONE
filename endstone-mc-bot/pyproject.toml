@@ -1,0 +1,17 @@
+[build-system]
+requires = ["setuptools>=61.0", "wheel"]
+build-backend = "setuptools.build_meta"
+
+[project]
+name = "endstone-mc-bot"
+version = "1.0.0"
+description = "Telegram bot for Minecraft Bedrock server management"
+dependencies = [
+    "endstone>=0.11.0",
+    "aiogram>=3.0.0",
+    "python-dotenv>=1.0.0",
+    "aiorcon>=0.1.0"
+]
+
+[project.entry-points."endstone"]
+mc-bot = "endstone_mc_bot:MCBotPlugin"
